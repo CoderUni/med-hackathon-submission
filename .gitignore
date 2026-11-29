@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+node_modules/
+frontend/dist/
+.DS_Store
+*.log
+
+prompts/
+backend/data/*.xls
+backend/data/*.xlsx
+*.xls
+*.xlsx

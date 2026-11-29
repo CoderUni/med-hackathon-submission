@@ -1,0 +1,24 @@
+http:
+  routers:
+    api-router:
+      rule: "PathPrefix(`/api`)"
+      entryPoints:
+        - web
+      service: backend-service
+      priority: 100
+    frontend-router:
+      rule: "PathPrefix(`/`)"
+      entryPoints:
+        - web
+      service: frontend-service
+      priority: 10
+
+  services:
+    backend-service:
+      loadBalancer:
+        servers:
+          - url: "http://backend:5000"
+    frontend-service:
+      loadBalancer:
+        servers:
+          - url: "http://frontend:80"

@@ -1,0 +1,1936 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-11-28T17:27:49.064251+08:00",
+  "total_entries": 298,
+  "entries": [
+    {
+      "drug_name": "0.9%氯化钠注射液（四药100ml中选）",
+      "specification": "100ml/袋",
+      "is_external": false,
+      "count": 27179
+    },
+    {
+      "drug_name": "0.9%氯化钠注射液（100ml中选）",
+      "specification": "100ml/袋",
+      "is_external": false,
+      "count": 14323
+    },
+    {
+      "drug_name": "盐酸苯海拉明注射液",
+      "specification": "1ml:20mg*10支/盒",
+      "is_external": false,
+      "count": 4965
+    },
+    {
+      "drug_name": "0.9%氯化钠注射液（四药250ml-中选）",
+      "specification": "250ml/袋",
+      "is_external": false,
+      "count": 3926
+    },
+    {
+      "drug_name": "地塞米松磷酸钠注射液(润弘-中选)",
+      "specification": "1ml:5mg*10支/盒",
+      "is_external": false,
+      "count": 3816
+    },
+    {
+      "drug_name": "灭菌注射用水(5ml浦月)",
+      "specification": "5ml*50支/盒",
+      "is_external": false,
+      "count": 2337
+    },
+    {
+      "drug_name": "0.9%氯化钠注射液（大冢250ml-中选）",
+      "specification": "250ml/袋",
+      "is_external": false,
+      "count": 1878
+    },
+    {
+      "drug_name": "(欣贝)盐酸托烷司琼注射液（中选）",
+      "specification": "1ml:5mg*5支/盒",
+      "is_external": false,
+      "count": 1834
+    },
+    {
+      "drug_name": "盐酸雷尼替丁注射液",
+      "specification": "2ml:50mg*10支/盒",
+      "is_external": false,
+      "count": 1150
+    },
+    {
+      "drug_name": "(自备)帕博利珠单抗注射液（可瑞达）",
+      "specification": "4ml:100mg/支",
+      "is_external": true,
+      "count": 1116
+    },
+    {
+      "drug_name": "5%葡萄糖注射液（四药100ml-中选）",
+      "specification": "100ml/袋",
+      "is_external": false,
+      "count": 1037
+    },
+    {
+      "drug_name": "(自备)特瑞普利单抗注射液（80mg拓益）（国谈）",
+      "specification": "80mg(2ml)/瓶",
+      "is_external": true,
+      "count": 1020
+    },
+    {
+      "drug_name": "(自备)特瑞普利单抗注射液（80mg拓益）",
+      "specification": "80mg(2ml)/瓶",
+      "is_external": true,
+      "count": 877
+    },
+    {
+      "drug_name": "(亚宝)盐酸雷尼替丁注射液",
+      "specification": "2ml:50mg*10支/盒",
+      "is_external": false,
+      "count": 823
+    },
+    {
+      "drug_name": "(自备)替雷利珠单抗注射液（百泽安）（国谈）",
+      "specification": "10ml:100mg/支",
+      "is_external": true,
+      "count": 703
+    },
+    {
+      "drug_name": "0.9%氯化钠注射液（四药500ml-中选）",
+      "specification": "500ml/袋",
+      "is_external": false,
+      "count": 645
+    },
+    {
+      "drug_name": "(自备)替雷利珠单抗注射液（百泽安）",
+      "specification": "10ml:100mg/支",
+      "is_external": true,
+      "count": 609
+    },
+    {
+      "drug_name": "阿瑞匹坦注射液",
+      "specification": "18ml:130mg/瓶",
+      "is_external": false,
+      "count": 597
+    },
+    {
+      "drug_name": "注射用硼替佐米（中选）",
+      "specification": "3.5mg/瓶",
+      "is_external": false,
+      "count": 591
+    },
+    {
+      "drug_name": "盐酸帕洛诺司琼注射液(吉欧停)(中选)",
+      "specification": "5ml:0.25mg*5支/盒",
+      "is_external": false,
+      "count": 578
+    },
+    {
+      "drug_name": "替雷利珠单抗注射液（百泽安）（国谈）",
+      "specification": "10ml:100mg/支",
+      "is_external": false,
+      "count": 527
+    },
+    {
+      "drug_name": "(自备)信迪利单抗注射液（达伯舒)(国谈)",
+      "specification": "10ml:100mg/瓶",
+      "is_external": true,
+      "count": 514
+    },
+    {
+      "drug_name": "肝素钠注射液（中选）",
+      "specification": "2ml:1.25万U*10支/盒",
+      "is_external": false,
+      "count": 466
+    },
+    {
+      "drug_name": "0.9%氯化钠注射液（大冢500ml-中选）",
+      "specification": "500ml/袋",
+      "is_external": false,
+      "count": 457
+    },
+    {
+      "drug_name": "注射用盐酸吉西他滨(泽菲0.2g)(中选)",
+      "specification": "0.2g/支",
+      "is_external": false,
+      "count": 454
+    },
+    {
+      "drug_name": "(自备)贝伐珠单抗注射液（达攸同）",
+      "specification": "4ml:100mg/支",
+      "is_external": true,
+      "count": 453
+    },
+    {
+      "drug_name": "维生素B6注射液(瑟瑞仕-中选)",
+      "specification": "1ml:50mg*10支/盒",
+      "is_external": false,
+      "count": 452
+    },
+    {
+      "drug_name": "(扶伊恒0.25g)氟尿嘧啶注射液(中选)",
+      "specification": "10ml:0.25g*5支/盒",
+      "is_external": false,
+      "count": 446
+    },
+    {
+      "drug_name": "5%葡萄糖注射液（双鹤-中选）",
+      "specification": "100ml/袋",
+      "is_external": false,
+      "count": 441
+    },
+    {
+      "drug_name": "(自备)注射用曲妥珠单抗（150mg汉曲优）",
+      "specification": "150mg/瓶",
+      "is_external": true,
+      "count": 427
+    },
+    {
+      "drug_name": "注射用盐酸吉西他滨（泽菲0.2g）",
+      "specification": "0.2g/支",
+      "is_external": false,
+      "count": 423
+    },
+    {
+      "drug_name": "(自备)信迪利单抗注射液（达伯舒）",
+      "specification": "10ml:100mg/瓶",
+      "is_external": true,
+      "count": 412
+    },
+    {
+      "drug_name": "注射用紫杉醇（白蛋白结合型）(齐鲁-中选）",
+      "specification": "100mg/瓶",
+      "is_external": false,
+      "count": 405
+    },
+    {
+      "drug_name": "(自备)纳武利尤单抗注射液（100mg）",
+      "specification": "10ml:100mg/支",
+      "is_external": true,
+      "count": 390
+    },
+    {
+      "drug_name": "(自备)阿替利珠单抗注射液（泰圣奇）",
+      "specification": "1200mg/20ml/瓶",
+      "is_external": true,
+      "count": 372
+    },
+    {
+      "drug_name": "特瑞普利单抗注射液（80mg拓益）（国谈）",
+      "specification": "80mg(2ml)/瓶",
+      "is_external": false,
+      "count": 358
+    },
+    {
+      "drug_name": "0.9%氯化钠注射液（10ml塑瓶-中选）",
+      "specification": "10ml/支",
+      "is_external": false,
+      "count": 343
+    },
+    {
+      "drug_name": "贝伐珠单抗注射液（达攸同）",
+      "specification": "4ml:100mg/支",
+      "is_external": false,
+      "count": 339
+    },
+    {
+      "drug_name": "(自备)贝伐珠单抗注射液（贝安汀）",
+      "specification": "4ml:100mg/支",
+      "is_external": true,
+      "count": 334
+    },
+    {
+      "drug_name": "硫酸阿托品注射液（0.5mg中选）",
+      "specification": "1ml:0.5mg/支",
+      "is_external": false,
+      "count": 326
+    },
+    {
+      "drug_name": "(自备)纳武利尤单抗注射液（40mg）",
+      "specification": "4ml:40mg/支",
+      "is_external": true,
+      "count": 300
+    },
+    {
+      "drug_name": "5%葡萄糖注射液（四药250ml-中选）",
+      "specification": "250ml/袋",
+      "is_external": false,
+      "count": 289
+    },
+    {
+      "drug_name": "替雷利珠单抗注射液（百泽安）",
+      "specification": "10ml:100mg/支",
+      "is_external": false,
+      "count": 288
+    },
+    {
+      "drug_name": "注射用培美曲塞二钠（尼赛0.5g-中选）",
+      "specification": "0.5g/支",
+      "is_external": false,
+      "count": 286
+    },
+    {
+      "drug_name": "注射用培美曲塞二钠（尼赛0.1g-中选）",
+      "specification": "0.1g/支",
+      "is_external": false,
+      "count": 277
+    },
+    {
+      "drug_name": "注射用曲妥珠单抗（150mg汉曲优）",
+      "specification": "150mg/瓶",
+      "is_external": false,
+      "count": 272
+    },
+    {
+      "drug_name": "(自备)舒格利单抗注射液",
+      "specification": "600mg:20ml/支",
+      "is_external": true,
+      "count": 261
+    },
+    {
+      "drug_name": "特瑞普利单抗注射液（80mg拓益）",
+      "specification": "80mg(2ml)/瓶",
+      "is_external": false,
+      "count": 261
+    },
+    {
+      "drug_name": "(自备)贝伐珠单抗注射液（艾瑞妥）",
+      "specification": "4ml:100mg/支",
+      "is_external": true,
+      "count": 259
+    },
+    {
+      "drug_name": "(自备)注射用卡瑞利珠单抗(改)(国谈)",
+      "specification": "200mg/瓶",
+      "is_external": true,
+      "count": 252
+    },
+    {
+      "drug_name": "盐酸帕洛诺司琼注射液（吉欧停）",
+      "specification": "5ml:0.25mg*5支/盒",
+      "is_external": false,
+      "count": 240
+    },
+    {
+      "drug_name": "(自备)注射用卡瑞利珠单抗（改）",
+      "specification": "200mg/瓶",
+      "is_external": true,
+      "count": 236
+    },
+    {
+      "drug_name": "奥沙利铂注射液（艾恒-中选）",
+      "specification": "10ml:50mg/支",
+      "is_external": false,
+      "count": 232
+    },
+    {
+      "drug_name": "(自备)贝伐珠单抗注射液（安倍斯）",
+      "specification": "4ml:100mg/瓶",
+      "is_external": true,
+      "count": 228
+    },
+    {
+      "drug_name": "注射用顺铂（齐鲁）",
+      "specification": "20mg*5支/盒",
+      "is_external": false,
+      "count": 228
+    },
+    {
+      "drug_name": "盐酸伊立替康注射液（立顺依-中选）",
+      "specification": "2ml:40mg/瓶",
+      "is_external": false,
+      "count": 224
+    },
+    {
+      "drug_name": "(自备)贝伐珠单抗注射液（安维汀）",
+      "specification": "4ml:100mg/支",
+      "is_external": true,
+      "count": 222
+    },
+    {
+      "drug_name": "5%葡萄糖注射液（四药500ml-中选）",
+      "specification": "500ml/袋",
+      "is_external": false,
+      "count": 221
+    },
+    {
+      "drug_name": "(自备)西妥昔单抗注射液(爱必妥)(国谈)",
+      "specification": "20ml:100mg/瓶",
+      "is_external": true,
+      "count": 212
+    },
+    {
+      "drug_name": "信迪利单抗注射液（达伯舒)(国谈)",
+      "specification": "10ml:100mg/瓶",
+      "is_external": false,
+      "count": 197
+    },
+    {
+      "drug_name": "(自备)(佳泰莱200mg)注射用芦康沙妥珠单抗（国谈）",
+      "specification": "200mg/瓶",
+      "is_external": true,
+      "count": 193
+    },
+    {
+      "drug_name": "甲磺酸多拉司琼注射液(国谈)",
+      "specification": "5ml:100mg/支",
+      "is_external": false,
+      "count": 186
+    },
+    {
+      "drug_name": "维生素B12注射液（天武-中选）",
+      "specification": "1ml:0.5mg*10支/盒",
+      "is_external": false,
+      "count": 182
+    },
+    {
+      "drug_name": "(自备)帕妥珠单抗注射液（安赛珠）",
+      "specification": "14ml:420mg/瓶",
+      "is_external": true,
+      "count": 176
+    },
+    {
+      "drug_name": "贝伐珠单抗注射液（安可达）",
+      "specification": "4ml:100mg/支",
+      "is_external": false,
+      "count": 175
+    },
+    {
+      "drug_name": "注射用亚叶酸钙",
+      "specification": "100mg/支",
+      "is_external": false,
+      "count": 160
+    },
+    {
+      "drug_name": "复方氯化钠注射液（林格氏）",
+      "specification": "500ml/瓶",
+      "is_external": false,
+      "count": 159
+    },
+    {
+      "drug_name": "(自备)度伐利尤单抗注射液（500mg英飞凡）",
+      "specification": "500mg/10ml/支",
+      "is_external": true,
+      "count": 156
+    },
+    {
+      "drug_name": "(自备)注射用维迪西妥单抗(国谈)",
+      "specification": "60mg/支",
+      "is_external": true,
+      "count": 148
+    },
+    {
+      "drug_name": "(自备)贝莫苏拜单抗注射液（安得卫）",
+      "specification": "600mg（20ml）/瓶",
+      "is_external": true,
+      "count": 145
+    },
+    {
+      "drug_name": "奥沙利铂注射液（艾恒）",
+      "specification": "10ml:50mg/支",
+      "is_external": false,
+      "count": 143
+    },
+    {
+      "drug_name": "注射用卡铂（50mg）",
+      "specification": "50mg/支",
+      "is_external": false,
+      "count": 143
+    },
+    {
+      "drug_name": "(自备)贝伐珠单抗注射液（安可达）",
+      "specification": "4ml:100mg/支",
+      "is_external": true,
+      "count": 141
+    },
+    {
+      "drug_name": "(自备)注射用曲妥珠单抗（60mg汉曲优）",
+      "specification": "60mg/瓶",
+      "is_external": true,
+      "count": 140
+    },
+    {
+      "drug_name": "(自备)注射用贝利尤单抗(倍力腾)(国谈)",
+      "specification": "120mg/支",
+      "is_external": true,
+      "count": 140
+    },
+    {
+      "drug_name": "信迪利单抗注射液（达伯舒）",
+      "specification": "10ml:100mg/瓶",
+      "is_external": false,
+      "count": 136
+    },
+    {
+      "drug_name": "(自备)(帕乐坦)帕妥珠单抗注射液",
+      "specification": "14ml:420mg/瓶",
+      "is_external": true,
+      "count": 132
+    },
+    {
+      "drug_name": "注射用阿扎胞苷(昕森-中选)",
+      "specification": "100mg/瓶",
+      "is_external": false,
+      "count": 129
+    },
+    {
+      "drug_name": "甲磺酸艾立布林注射液(海乐卫)",
+      "specification": "2ml:1mg/瓶",
+      "is_external": false,
+      "count": 124
+    },
+    {
+      "drug_name": "(自备)斯鲁利单抗注射液（汉斯状）",
+      "specification": "10ml:100mg/瓶",
+      "is_external": true,
+      "count": 120
+    },
+    {
+      "drug_name": "5%葡萄糖注射液（双鹤-中选）",
+      "specification": "500ml/袋",
+      "is_external": false,
+      "count": 120
+    },
+    {
+      "drug_name": "(自备)注射用德曲妥珠单抗（国谈）",
+      "specification": "100mg/瓶",
+      "is_external": true,
+      "count": 115
+    },
+    {
+      "drug_name": "(自备)艾加莫德α注射液(卫伟迦)(国谈)",
+      "specification": "400mg/20ml/瓶",
+      "is_external": true,
+      "count": 111
+    },
+    {
+      "drug_name": "甲磺酸多拉司琼注射液",
+      "specification": "5ml:100mg/支",
+      "is_external": false,
+      "count": 110
+    },
+    {
+      "drug_name": "(自备)阿得贝利单抗注射液（艾瑞利)",
+      "specification": "600mg:12ml/瓶",
+      "is_external": true,
+      "count": 109
+    },
+    {
+      "drug_name": "(自备)卡度尼利单抗注射液(125mg)",
+      "specification": "10ml:125mg/支",
+      "is_external": true,
+      "count": 108
+    },
+    {
+      "drug_name": "盐酸异丙嗪注射液（非那根50mg）",
+      "specification": "2ml:50mg*10支/盒",
+      "is_external": false,
+      "count": 108
+    },
+    {
+      "drug_name": "(自备)卡度尼利单抗注射液(125mg)(国谈)",
+      "specification": "10ml:125mg/支",
+      "is_external": true,
+      "count": 107
+    },
+    {
+      "drug_name": "5%葡萄糖注射液（双鹤-中选）",
+      "specification": "250ml/袋",
+      "is_external": false,
+      "count": 106
+    },
+    {
+      "drug_name": "异甘草酸镁注射液（天晴甘美-中选）",
+      "specification": "10ml:50mg*2支/盒",
+      "is_external": false,
+      "count": 103
+    },
+    {
+      "drug_name": "注射用奥美拉唑钠（40mg中选）",
+      "specification": "40mg*10瓶/盒",
+      "is_external": false,
+      "count": 102
+    },
+    {
+      "drug_name": "注射用卡瑞利珠单抗(改)(国谈)",
+      "specification": "200mg/瓶",
+      "is_external": false,
+      "count": 97
+    },
+    {
+      "drug_name": "注射用盐酸吉西他滨（健择200mg）",
+      "specification": "200mg/支",
+      "is_external": false,
+      "count": 95
+    },
+    {
+      "drug_name": "(亿迈林)盐酸伊立替康注射液（中选）",
+      "specification": "2ml:40mg*6支/盒",
+      "is_external": false,
+      "count": 93
+    },
+    {
+      "drug_name": "(自备)西妥昔单抗注射液（爱必妥）",
+      "specification": "20ml:100mg/瓶",
+      "is_external": true,
+      "count": 92
+    },
+    {
+      "drug_name": "(自备)(10ml)帕妥珠曲妥珠单抗注射液(皮下注射)(维持)(国谈)",
+      "specification": "10ml:（600mg+600mg）/瓶",
+      "is_external": true,
+      "count": 91
+    },
+    {
+      "drug_name": "(自备)(佳泰莱100mg)注射用芦康沙妥珠单抗(国谈)",
+      "specification": "100mg/瓶",
+      "is_external": true,
+      "count": 91
+    },
+    {
+      "drug_name": "(自备)贝伐珠单抗注射液（安贝珠）",
+      "specification": "4ml:100mg/瓶",
+      "is_external": true,
+      "count": 90
+    },
+    {
+      "drug_name": "西妥昔单抗注射液(爱必妥)(国谈)",
+      "specification": "20ml:100mg/瓶",
+      "is_external": false,
+      "count": 90
+    },
+    {
+      "drug_name": "(自备)依沃西单抗注射液（依达方）（国谈）",
+      "specification": "100mg（10ml）/瓶",
+      "is_external": true,
+      "count": 87
+    },
+    {
+      "drug_name": "(自备)注射用伊尼妥单抗（赛普汀）（国谈）",
+      "specification": "50mg/支",
+      "is_external": true,
+      "count": 87
+    },
+    {
+      "drug_name": "(自备)依沃西单抗注射液（依达方）",
+      "specification": "100mg（10ml）/瓶",
+      "is_external": true,
+      "count": 86
+    },
+    {
+      "drug_name": "(丽奥佳)注射用奥美拉唑钠（中选）",
+      "specification": "40mg*10瓶/盒",
+      "is_external": false,
+      "count": 85
+    },
+    {
+      "drug_name": "(帕乐坦)帕妥珠单抗注射液",
+      "specification": "14ml:420mg/瓶",
+      "is_external": false,
+      "count": 85
+    },
+    {
+      "drug_name": "(10ml)帕妥珠曲妥珠单抗注射液(皮下注射)(维持)(国谈)",
+      "specification": "10ml:（600mg+600mg）/瓶",
+      "is_external": false,
+      "count": 78
+    },
+    {
+      "drug_name": "注射用卡瑞利珠单抗（改）",
+      "specification": "200mg/瓶",
+      "is_external": false,
+      "count": 74
+    },
+    {
+      "drug_name": "贝伐珠单抗注射液（安维汀）",
+      "specification": "4ml:100mg/支",
+      "is_external": false,
+      "count": 73
+    },
+    {
+      "drug_name": "(必喜)注射用亚叶酸钙",
+      "specification": "100mg*10瓶/盒",
+      "is_external": false,
+      "count": 70
+    },
+    {
+      "drug_name": "(自备)艾帕洛利托沃瑞利单抗注射液(齐倍安)（国谈）",
+      "specification": "50mg（2ml）/瓶",
+      "is_external": true,
+      "count": 70
+    },
+    {
+      "drug_name": "注射用奥沙利铂（乐沙定）",
+      "specification": "50mg/支",
+      "is_external": false,
+      "count": 70
+    },
+    {
+      "drug_name": "(自备)注射用德曲妥珠单抗",
+      "specification": "100mg/瓶",
+      "is_external": true,
+      "count": 67
+    },
+    {
+      "drug_name": "(自备)西妥昔单抗β注射液（恩立妥）（国谈）",
+      "specification": "10ml:100mg/瓶",
+      "is_external": true,
+      "count": 67
+    },
+    {
+      "drug_name": "0.9%氯化钠注射液（10ml塑瓶）",
+      "specification": "10ml/支",
+      "is_external": false,
+      "count": 67
+    },
+    {
+      "drug_name": "(自备)(瑞坦宁)注射用磷罗拉匹坦帕洛诺司琼(国谈)",
+      "specification": "218mg：0.25mg/支",
+      "is_external": true,
+      "count": 65
+    },
+    {
+      "drug_name": "(自备)注射用芦康沙妥珠单抗(佳泰莱)",
+      "specification": "200mg/瓶",
+      "is_external": true,
+      "count": 60
+    },
+    {
+      "drug_name": "地舒单抗注射液（安加维）",
+      "specification": "120mg(1.7ml)/瓶",
+      "is_external": false,
+      "count": 59
+    },
+    {
+      "drug_name": "(佑攸)注射用阿扎胞苷（中选）",
+      "specification": "100mg/瓶",
+      "is_external": false,
+      "count": 57
+    },
+    {
+      "drug_name": "(自备)地舒单抗注射液（安加维）",
+      "specification": "120mg(1.7ml)/瓶",
+      "is_external": true,
+      "count": 57
+    },
+    {
+      "drug_name": "(自备)西妥昔单抗β注射液（恩立妥）",
+      "specification": "10ml:100mg/瓶",
+      "is_external": true,
+      "count": 56
+    },
+    {
+      "drug_name": "(自备)伊匹木单抗注射液",
+      "specification": "50mg:10ml/瓶",
+      "is_external": true,
+      "count": 54
+    },
+    {
+      "drug_name": "(自备)恩朗苏拜单抗注射液（恩舒幸)(国谈)",
+      "specification": "100mg（10ml）*1瓶/盒",
+      "is_external": true,
+      "count": 54
+    },
+    {
+      "drug_name": "5%葡萄糖氯化钠注射液（四药500ml-中选）",
+      "specification": "500ml/袋",
+      "is_external": false,
+      "count": 52
+    },
+    {
+      "drug_name": "(天方)维生素C注射液(中选)",
+      "specification": "2ml:0.5g*10支/盒",
+      "is_external": false,
+      "count": 49
+    },
+    {
+      "drug_name": "(自备)注射用维迪西妥单抗",
+      "specification": "60mg/支",
+      "is_external": true,
+      "count": 46
+    },
+    {
+      "drug_name": "(自备)雷莫西尤单抗注射液（希冉择）",
+      "specification": "50mL:500mg/瓶",
+      "is_external": true,
+      "count": 46
+    },
+    {
+      "drug_name": "注射用硫酸长春新碱（10支装）",
+      "specification": "1mg/支",
+      "is_external": false,
+      "count": 46
+    },
+    {
+      "drug_name": "(自备)(施瑞立)托珠单抗注射液",
+      "specification": "400mg/20ml/瓶",
+      "is_external": true,
+      "count": 45
+    },
+    {
+      "drug_name": "(自备)(皮下注射)曲妥珠单抗注射液(国谈)",
+      "specification": "600mg:5ml/瓶",
+      "is_external": true,
+      "count": 44
+    },
+    {
+      "drug_name": "(自备)恩朗苏拜单抗注射液（恩舒幸）",
+      "specification": "100mg（10ml）*1瓶/盒",
+      "is_external": true,
+      "count": 44
+    },
+    {
+      "drug_name": "(自备)注射用伊尼妥单抗（赛普汀）",
+      "specification": "50mg/支",
+      "is_external": true,
+      "count": 44
+    },
+    {
+      "drug_name": "(自备)注射用卡非佐米(凯洛斯)(国谈)",
+      "specification": "60mg/瓶",
+      "is_external": true,
+      "count": 41
+    },
+    {
+      "drug_name": "维生素C注射液（中选）",
+      "specification": "2ml:0.5g*10支/盒",
+      "is_external": false,
+      "count": 40
+    },
+    {
+      "drug_name": "注射用因卡膦酸二钠",
+      "specification": "5mg/瓶",
+      "is_external": false,
+      "count": 38
+    },
+    {
+      "drug_name": "西妥昔单抗注射液（爱必妥）",
+      "specification": "20ml:100mg/瓶",
+      "is_external": false,
+      "count": 38
+    },
+    {
+      "drug_name": "(自备)派安普利单抗注射液(安尼可)(国谈)",
+      "specification": "10ml:100mg/支",
+      "is_external": true,
+      "count": 37
+    },
+    {
+      "drug_name": "(自备)艾帕洛利托沃瑞利单抗注射液(齐倍安)",
+      "specification": "50mg（2ml）/瓶",
+      "is_external": true,
+      "count": 36
+    },
+    {
+      "drug_name": "(自备)卡莫司汀注射液",
+      "specification": "2g:0.125g/支",
+      "is_external": true,
+      "count": 35
+    },
+    {
+      "drug_name": "(自备)尼妥珠单抗注射液（泰欣生）",
+      "specification": "10ml:50mg/支",
+      "is_external": true,
+      "count": 34
+    },
+    {
+      "drug_name": "(自备)普特利单抗注射液（普佑恒）",
+      "specification": "100mg:10ml/瓶",
+      "is_external": true,
+      "count": 34
+    },
+    {
+      "drug_name": "多烯磷脂酰胆碱注射液（国产-中选）",
+      "specification": "5ml:232.5mg*4瓶/盒",
+      "is_external": false,
+      "count": 34
+    },
+    {
+      "drug_name": "注射用艾司奥美拉唑钠(倍密达)",
+      "specification": "40mg*10瓶/盒",
+      "is_external": false,
+      "count": 33
+    },
+    {
+      "drug_name": "(自备)奥妥珠单抗注射液(1000mg)（国谈）",
+      "specification": "40ml:1000mg/支",
+      "is_external": true,
+      "count": 32
+    },
+    {
+      "drug_name": "帕妥珠单抗注射液（帕捷特）",
+      "specification": "14ml:420mg/瓶",
+      "is_external": false,
+      "count": 32
+    },
+    {
+      "drug_name": "多西他赛注射液(20mg正大)",
+      "specification": "1ml:20mg/支",
+      "is_external": false,
+      "count": 31
+    },
+    {
+      "drug_name": "多西他赛注射液(20mg正大)(中选)",
+      "specification": "1ml:20mg/支",
+      "is_external": false,
+      "count": 31
+    },
+    {
+      "drug_name": "注射用奈达铂（捷佰舒）",
+      "specification": "10mg*5瓶/盒",
+      "is_external": false,
+      "count": 31
+    },
+    {
+      "drug_name": "(自备)注射用贝利尤单抗(倍力腾)",
+      "specification": "120mg/支",
+      "is_external": true,
+      "count": 30
+    },
+    {
+      "drug_name": "紫杉醇注射液（欣尔金-中选）",
+      "specification": "5ml:30mg/瓶",
+      "is_external": false,
+      "count": 30
+    },
+    {
+      "drug_name": "(自备)派安普利单抗注射液（安尼可）",
+      "specification": "10ml:100mg/支",
+      "is_external": true,
+      "count": 29
+    },
+    {
+      "drug_name": "(自备)艾加莫德α注射液（卫伟迦）",
+      "specification": "400mg/20ml/瓶",
+      "is_external": true,
+      "count": 29
+    },
+    {
+      "drug_name": "(自备)(10ml)帕妥珠曲妥珠单抗注射液(皮下注射)(维持)",
+      "specification": "10ml:（600mg+600mg）/瓶",
+      "is_external": true,
+      "count": 28
+    },
+    {
+      "drug_name": "注射用环磷酰胺（安道生）",
+      "specification": "200mg/支",
+      "is_external": false,
+      "count": 28
+    },
+    {
+      "drug_name": "(自备)帕妥珠单抗注射液（帕捷特）",
+      "specification": "14ml:420mg/瓶",
+      "is_external": true,
+      "count": 27
+    },
+    {
+      "drug_name": "(自备)利妥昔单抗注射液（正大天晴）",
+      "specification": "10ml:100mg/支",
+      "is_external": true,
+      "count": 26
+    },
+    {
+      "drug_name": "(自备)注射用卡非佐米(凯洛斯)",
+      "specification": "60mg/瓶",
+      "is_external": true,
+      "count": 26
+    },
+    {
+      "drug_name": "注射用曲妥珠单抗（赛妥）",
+      "specification": "150mg/瓶",
+      "is_external": false,
+      "count": 26
+    },
+    {
+      "drug_name": "(自备)盐酸伊立替康脂质体注射液(欧意)(国谈)",
+      "specification": "10ml:43mg/支",
+      "is_external": true,
+      "count": 25
+    },
+    {
+      "drug_name": "注射用卡非佐米(凯洛斯)(国谈)",
+      "specification": "60mg/瓶",
+      "is_external": false,
+      "count": 23
+    },
+    {
+      "drug_name": "(舒立瑞)依库珠单抗注射液（国谈）",
+      "specification": "300mg:30mL/瓶",
+      "is_external": false,
+      "count": 22
+    },
+    {
+      "drug_name": "(自备)(艾维达)注射用瑞康曲妥珠单抗(国谈)",
+      "specification": "0.1g/瓶",
+      "is_external": true,
+      "count": 21
+    },
+    {
+      "drug_name": "(襄生)呋塞米注射液（速尿针-中选）",
+      "specification": "2ml:20mg*10支/盒",
+      "is_external": false,
+      "count": 20
+    },
+    {
+      "drug_name": "(15%)氯化钾注射液(中选)(新)",
+      "specification": "10ml:1.5g*50支/盒",
+      "is_external": false,
+      "count": 19
+    },
+    {
+      "drug_name": "(三联)注射用亚叶酸钙",
+      "specification": "100mg/支",
+      "is_external": false,
+      "count": 19
+    },
+    {
+      "drug_name": "注射用奥美拉唑钠（40mg）",
+      "specification": "40mg*10瓶/盒",
+      "is_external": false,
+      "count": 19
+    },
+    {
+      "drug_name": "(自备)注射用曲妥珠单抗（赛妥）",
+      "specification": "150mg/瓶",
+      "is_external": true,
+      "count": 18
+    },
+    {
+      "drug_name": "注射用盐酸博来霉素",
+      "specification": "15个USP博来霉素单位/支",
+      "is_external": false,
+      "count": 18
+    },
+    {
+      "drug_name": "注射用艾司奥美拉唑钠(倍密达-中选)",
+      "specification": "40mg*10瓶/盒",
+      "is_external": false,
+      "count": 18
+    },
+    {
+      "drug_name": "紫杉醇注射液（泰素）",
+      "specification": "5ml:30mg/支",
+      "is_external": false,
+      "count": 18
+    },
+    {
+      "drug_name": "(自备)盐酸伊立替康脂质体注射液（欧意）",
+      "specification": "10ml:43mg/支",
+      "is_external": true,
+      "count": 17
+    },
+    {
+      "drug_name": "注射用紫杉醇脂质体（力朴素）",
+      "specification": "30mg/瓶",
+      "is_external": false,
+      "count": 17
+    },
+    {
+      "drug_name": "(科伦)甘露醇注射液（100ml）",
+      "specification": "100ml:20g（20%）/袋",
+      "is_external": false,
+      "count": 16
+    },
+    {
+      "drug_name": "(自备)利妥昔单抗注射液（500mg汉利康）",
+      "specification": "500mg:50ml/瓶",
+      "is_external": true,
+      "count": 16
+    },
+    {
+      "drug_name": "5%葡萄糖氯化钠注射液（双鹤-中选）",
+      "specification": "250ml/袋",
+      "is_external": false,
+      "count": 16
+    },
+    {
+      "drug_name": "(自备)奥妥珠单抗注射液(1000mg)",
+      "specification": "40ml:1000mg/支",
+      "is_external": true,
+      "count": 15
+    },
+    {
+      "drug_name": "(久安)复方氨基酸注射液（18AA-V-SF）",
+      "specification": "250ml/瓶",
+      "is_external": false,
+      "count": 14
+    },
+    {
+      "drug_name": "(自备)替妥尤单抗N01注射液（国谈）",
+      "specification": "500mg（10ml）/瓶",
+      "is_external": true,
+      "count": 14
+    },
+    {
+      "drug_name": "(自备)注射用恩美曲妥珠单抗（100mg赫赛莱)(国谈)",
+      "specification": "100mg/瓶",
+      "is_external": true,
+      "count": 14
+    },
+    {
+      "drug_name": "(自备)注射用紫杉醇聚合物胶束",
+      "specification": "30mg/瓶",
+      "is_external": true,
+      "count": 13
+    },
+    {
+      "drug_name": "注射用伊尼妥单抗（赛普汀）（国谈）",
+      "specification": "50mg/支",
+      "is_external": false,
+      "count": 13
+    },
+    {
+      "drug_name": "注射用甲氨蝶呤（5mg）",
+      "specification": "5mg/支",
+      "is_external": false,
+      "count": 13
+    },
+    {
+      "drug_name": "注射用阿糖胞苷（0.1g）",
+      "specification": "0.1g/支",
+      "is_external": false,
+      "count": 13
+    },
+    {
+      "drug_name": "肌苷注射液（天武）",
+      "specification": "2ml:0.1g*10支/盒",
+      "is_external": false,
+      "count": 13
+    },
+    {
+      "drug_name": "西妥昔单抗β注射液（恩立妥）（国谈）",
+      "specification": "10ml:100mg/瓶",
+      "is_external": false,
+      "count": 13
+    },
+    {
+      "drug_name": "(自备)注射用胸腺法新（日达仙）",
+      "specification": "1.6mg/支",
+      "is_external": true,
+      "count": 12
+    },
+    {
+      "drug_name": "(自备)达雷妥尤单抗注射液(兆珂100mg)(国谈)",
+      "specification": "100mg:5ml/瓶",
+      "is_external": true,
+      "count": 12
+    },
+    {
+      "drug_name": "(自备)达雷妥尤单抗注射液(兆珂400mg)(国谈)",
+      "specification": "400mg:20ml/瓶",
+      "is_external": true,
+      "count": 12
+    },
+    {
+      "drug_name": "5%葡萄糖氯化钠注射液（四药250ml-中选）",
+      "specification": "250ml/袋",
+      "is_external": false,
+      "count": 12
+    },
+    {
+      "drug_name": "注射用复方甘草酸苷（40mg中选）",
+      "specification": "40mg*10瓶/盒",
+      "is_external": false,
+      "count": 12
+    },
+    {
+      "drug_name": "注射用多种维生素（12）",
+      "specification": "5ml/支",
+      "is_external": false,
+      "count": 12
+    },
+    {
+      "drug_name": "注射用维迪西妥单抗(国谈)",
+      "specification": "60mg/支",
+      "is_external": false,
+      "count": 12
+    },
+    {
+      "drug_name": "（赛博尔10000IU）人促红素注射液(中选)",
+      "specification": "10000IU*2支/盒",
+      "is_external": false,
+      "count": 12
+    },
+    {
+      "drug_name": "(石四药)浓氯化钠注射液(中选)",
+      "specification": "10ml:1g*50支/盒",
+      "is_external": false,
+      "count": 11
+    },
+    {
+      "drug_name": "注射用维迪西妥单抗",
+      "specification": "60mg/支",
+      "is_external": false,
+      "count": 11
+    },
+    {
+      "drug_name": "西妥昔单抗β注射液（恩立妥）",
+      "specification": "10ml:100mg/瓶",
+      "is_external": false,
+      "count": 11
+    },
+    {
+      "drug_name": "(10ml)帕妥珠曲妥珠单抗注射液(皮下注射)(维持)",
+      "specification": "10ml:（600mg+600mg）/瓶",
+      "is_external": false,
+      "count": 10
+    },
+    {
+      "drug_name": "(皮下注射)曲妥珠单抗注射液",
+      "specification": "600mg:5ml/瓶",
+      "is_external": false,
+      "count": 10
+    },
+    {
+      "drug_name": "(自备)仑卡奈单抗注射液（乐意保）",
+      "specification": "200mg(2ml)/瓶",
+      "is_external": true,
+      "count": 10
+    },
+    {
+      "drug_name": "(自备)注射用因卡膦酸二钠",
+      "specification": "5mg/瓶",
+      "is_external": true,
+      "count": 10
+    },
+    {
+      "drug_name": "(自备)注射用维布妥昔单抗（安适利）（国谈）",
+      "specification": "50mg/瓶",
+      "is_external": true,
+      "count": 10
+    },
+    {
+      "drug_name": "(自备)达雷妥尤单抗注射液(兆珂400mg)",
+      "specification": "400mg:20ml/瓶",
+      "is_external": true,
+      "count": 10
+    },
+    {
+      "drug_name": "5%葡萄糖氯化钠注射液（双鹤-中选）",
+      "specification": "500ml/袋",
+      "is_external": false,
+      "count": 10
+    },
+    {
+      "drug_name": "依沃西单抗注射液（依达方）（国谈）",
+      "specification": "100mg（10ml）/瓶",
+      "is_external": false,
+      "count": 10
+    },
+    {
+      "drug_name": "注射用雷替曲塞",
+      "specification": "2mg/支",
+      "is_external": false,
+      "count": 10
+    },
+    {
+      "drug_name": "利妥昔单抗注射液（100mg汉利康-中选）",
+      "specification": "10ml:100mg/支",
+      "is_external": false,
+      "count": 9
+    },
+    {
+      "drug_name": "脂肪乳氨基酸(17)葡萄糖(11%)注射液(中选)",
+      "specification": "1440ml/袋",
+      "is_external": false,
+      "count": 9
+    },
+    {
+      "drug_name": "(自备)(皮下注射)曲妥珠单抗注射液",
+      "specification": "600mg:5ml/瓶",
+      "is_external": true,
+      "count": 8
+    },
+    {
+      "drug_name": "(自备)达雷妥尤单抗注射液(兆珂100mg)",
+      "specification": "100mg:5ml/瓶",
+      "is_external": true,
+      "count": 8
+    },
+    {
+      "drug_name": "10%葡萄糖注射液（四药100ml-中选）",
+      "specification": "100ml/袋",
+      "is_external": false,
+      "count": 8
+    },
+    {
+      "drug_name": "依库珠单抗注射液（舒立瑞）",
+      "specification": "300mg:30mL/瓶",
+      "is_external": false,
+      "count": 8
+    },
+    {
+      "drug_name": "注射用洛铂(10mg中选)",
+      "specification": "10mg/支",
+      "is_external": false,
+      "count": 8
+    },
+    {
+      "drug_name": "注射用硫酸长春地辛（西艾克）",
+      "specification": "1mg/瓶",
+      "is_external": false,
+      "count": 8
+    },
+    {
+      "drug_name": "重组人血管内皮抑制素注射液（恩度）",
+      "specification": "3ml:15mg/支",
+      "is_external": false,
+      "count": 8
+    },
+    {
+      "drug_name": "(佳泰莱200mg)注射用芦康沙妥珠单抗（国谈）",
+      "specification": "200mg/瓶",
+      "is_external": false,
+      "count": 7
+    },
+    {
+      "drug_name": "(自备)（多美素20mg）盐酸多柔比星脂质体注射液(中选)",
+      "specification": "10ml:20mg/瓶",
+      "is_external": true,
+      "count": 7
+    },
+    {
+      "drug_name": "(艾莫康)注射用艾司奥美拉唑钠（中选）",
+      "specification": "40mg*6瓶/盒",
+      "is_external": false,
+      "count": 7
+    },
+    {
+      "drug_name": "奥妥珠单抗注射液(1000mg)（国谈）",
+      "specification": "40ml:1000mg/支",
+      "is_external": false,
+      "count": 7
+    },
+    {
+      "drug_name": "注射用恩美曲妥珠单抗（100mg赫赛莱）",
+      "specification": "100mg/瓶",
+      "is_external": false,
+      "count": 7
+    },
+    {
+      "drug_name": "注射用艾普拉唑钠(壹丽安)(新)(国谈)",
+      "specification": "10mg/支",
+      "is_external": false,
+      "count": 7
+    },
+    {
+      "drug_name": "注射用艾普拉唑钠（壹丽安）（新）",
+      "specification": "10mg/支",
+      "is_external": false,
+      "count": 7
+    },
+    {
+      "drug_name": "(自备)注射用戈沙妥珠单抗（拓达维）",
+      "specification": "180mg/瓶",
+      "is_external": true,
+      "count": 6
+    },
+    {
+      "drug_name": "(自备)注射用泰它西普(国谈)",
+      "specification": "80mg/支",
+      "is_external": true,
+      "count": 6
+    },
+    {
+      "drug_name": "(自备)注射用紫杉醇聚合物胶束（国谈）",
+      "specification": "30mg/瓶",
+      "is_external": true,
+      "count": 6
+    },
+    {
+      "drug_name": "(自备)硫培非格司亭注射液(国谈)",
+      "specification": "0.6ml:6mg/支",
+      "is_external": true,
+      "count": 6
+    },
+    {
+      "drug_name": "依库珠单抗注射液（舒立瑞）（国谈）",
+      "specification": "300mg:30mL/瓶",
+      "is_external": false,
+      "count": 6
+    },
+    {
+      "drug_name": "注射用司妥昔单抗（萨温珂)(国谈)",
+      "specification": "100mg/瓶",
+      "is_external": false,
+      "count": 6
+    },
+    {
+      "drug_name": "注射用恩美曲妥珠单抗（100mg赫赛莱)(国谈)",
+      "specification": "100mg/瓶",
+      "is_external": false,
+      "count": 6
+    },
+    {
+      "drug_name": "美司钠注射液",
+      "specification": "4ml:0.4g/支",
+      "is_external": false,
+      "count": 6
+    },
+    {
+      "drug_name": "(佳泰莱100mg)注射用芦康沙妥珠单抗(国谈)",
+      "specification": "100mg/瓶",
+      "is_external": false,
+      "count": 5
+    },
+    {
+      "drug_name": "(自备)(佳泰莱200mg)注射用芦康沙妥珠单抗",
+      "specification": "200mg/瓶",
+      "is_external": true,
+      "count": 5
+    },
+    {
+      "drug_name": "(自备)注射用奥沙利铂（乐沙定）",
+      "specification": "50mg/支",
+      "is_external": true,
+      "count": 5
+    },
+    {
+      "drug_name": "(自备)盐酸伊立替康脂质体注射液(Ⅱ)(越优力)",
+      "specification": "8ml:37.66mg/瓶",
+      "is_external": true,
+      "count": 5
+    },
+    {
+      "drug_name": "(自备)盐酸伊立替康脂质体注射液(Ⅱ)(越优力)(国谈)",
+      "specification": "8ml:37.66mg/瓶",
+      "is_external": true,
+      "count": 5
+    },
+    {
+      "drug_name": "帕博利珠单抗注射液（可瑞达）",
+      "specification": "4ml:100mg/支",
+      "is_external": false,
+      "count": 5
+    },
+    {
+      "drug_name": "注射用德曲妥珠单抗（国谈）",
+      "specification": "100mg/瓶",
+      "is_external": false,
+      "count": 5
+    },
+    {
+      "drug_name": "注射用盐酸多柔比星（普德-中选）",
+      "specification": "10mg*10支/盒",
+      "is_external": false,
+      "count": 5
+    },
+    {
+      "drug_name": "注射用贝利尤单抗(倍力腾)(国谈)",
+      "specification": "120mg/支",
+      "is_external": false,
+      "count": 5
+    },
+    {
+      "drug_name": "(自备)恩沃利单抗注射液",
+      "specification": "1ml:200mg/支",
+      "is_external": true,
+      "count": 4
+    },
+    {
+      "drug_name": "(自备)注射用唑来膦酸浓溶液（择泰）",
+      "specification": "5ml:4mg/支",
+      "is_external": true,
+      "count": 4
+    },
+    {
+      "drug_name": "(自备)注射用维贝柯妥塔单抗(美佑恒)",
+      "specification": "50mg/瓶",
+      "is_external": true,
+      "count": 4
+    },
+    {
+      "drug_name": "注射用伊尼妥单抗（赛普汀）",
+      "specification": "50mg/支",
+      "is_external": false,
+      "count": 4
+    },
+    {
+      "drug_name": "注射用培美曲塞二钠（100mg力比泰-中选）",
+      "specification": "100mg/瓶",
+      "is_external": false,
+      "count": 4
+    },
+    {
+      "drug_name": "注射用盐酸表柔比星（法玛新）",
+      "specification": "10mg/支",
+      "is_external": false,
+      "count": 4
+    },
+    {
+      "drug_name": "派安普利单抗注射液(安尼可)(国谈)",
+      "specification": "10ml:100mg/支",
+      "is_external": false,
+      "count": 4
+    },
+    {
+      "drug_name": "浓氯化钠注射液（科伦-中选）",
+      "specification": "10ml:1g*50支/盒",
+      "is_external": false,
+      "count": 4
+    },
+    {
+      "drug_name": "银杏叶提取物注射液（悦康-中选）",
+      "specification": "5ml:17.5mg*10支/盒",
+      "is_external": false,
+      "count": 4
+    },
+    {
+      "drug_name": "(天晴依泰)注射用唑来膦酸浓溶液(中选)",
+      "specification": "5ml:4mg/支",
+      "is_external": false,
+      "count": 3
+    },
+    {
+      "drug_name": "(自备)(舒立瑞)依库珠单抗注射液（国谈）",
+      "specification": "300mg:30mL/瓶",
+      "is_external": true,
+      "count": 3
+    },
+    {
+      "drug_name": "(自备)注射用维泊妥珠单抗（优罗华）（国谈）",
+      "specification": "30mg/瓶",
+      "is_external": true,
+      "count": 3
+    },
+    {
+      "drug_name": "(高罗华)格菲妥单抗注射液(国谈)",
+      "specification": "10mg(10ml)/瓶",
+      "is_external": false,
+      "count": 3
+    },
+    {
+      "drug_name": "注射用司妥昔单抗（萨温珂）",
+      "specification": "100mg/瓶",
+      "is_external": false,
+      "count": 3
+    },
+    {
+      "drug_name": "（150ug白特喜）人粒细胞刺激因子注射液(中选)",
+      "specification": "150ug/支",
+      "is_external": false,
+      "count": 3
+    },
+    {
+      "drug_name": "(250ml)中/长链脂肪乳注射液(C6-24)(中选)",
+      "specification": "250ml（20%）/瓶",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "(皮下注射)曲妥珠单抗注射液(国谈)",
+      "specification": "600mg:5ml/瓶",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "(自备)(15ml)帕妥珠曲妥珠单抗注射液(皮下注射)(负荷)（国谈）",
+      "specification": "15ml:（1200mg+600mg）/瓶",
+      "is_external": true,
+      "count": 2
+    },
+    {
+      "drug_name": "(自备)注射用恩美曲妥珠单抗（100mg赫赛莱）",
+      "specification": "100mg/瓶",
+      "is_external": true,
+      "count": 2
+    },
+    {
+      "drug_name": "(自备)索卡佐利单抗注射液（善克钰）",
+      "specification": "100mg:4ml/瓶",
+      "is_external": true,
+      "count": 2
+    },
+    {
+      "drug_name": "(自备)艾贝格司亭α注射液(亿立舒)(国谈)",
+      "specification": "20mg:1.0ml/支",
+      "is_external": true,
+      "count": 2
+    },
+    {
+      "drug_name": "(自备)（新瑞白）聚乙二醇化重组人粒细胞刺激因子注射液(中选)",
+      "specification": "1ml:3mg/支",
+      "is_external": true,
+      "count": 2
+    },
+    {
+      "drug_name": "(自备)（津优力）聚乙二醇化重组人粒细胞刺激因子注射液(中选)",
+      "specification": "1ml:3mg/支",
+      "is_external": true,
+      "count": 2
+    },
+    {
+      "drug_name": "(预填充-联邦优倍灵)门冬胰岛素注射液(中选)",
+      "specification": "3ml:300单位(预填充)/支",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "10%葡萄糖注射液(四药250ml-中选）",
+      "specification": "250ml/袋",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "依托泊苷注射液（VP-16）",
+      "specification": "5ml:0.1g*5支/盒",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "利妥昔单抗注射液（达伯华-中选）",
+      "specification": "10ml:100mg/瓶",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "卡度尼利单抗注射液(125mg)(国谈)",
+      "specification": "10ml:125mg/支",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "唑来膦酸注射液（密迪-中选）",
+      "specification": "100ml:5mg/支",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "复方氨基酸注射液(20AA-辰欣-中选)",
+      "specification": "500ml:50g/瓶",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "尼妥珠单抗注射液（泰欣生）",
+      "specification": "10ml:50mg/支",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "托珠单抗注射液（雅美罗）",
+      "specification": "80mg:4ml/支",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "注射用培美曲塞二钠（0.5g力比泰-中选）",
+      "specification": "0.5g/支",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "注射用异环磷酰胺",
+      "specification": "0.5g*5支/盒",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "注射用德曲妥珠单抗",
+      "specification": "100mg/瓶",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "注射用盐酸吡柔比星",
+      "specification": "10mg/支",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "注射用盐酸柔红霉素",
+      "specification": "20mg/支",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "贝莫苏拜单抗注射液（安得卫）",
+      "specification": "600mg（20ml）/瓶",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "（津优力）聚乙二醇化重组人粒细胞刺激因子注射液(中选)",
+      "specification": "1ml:3mg/支",
+      "is_external": false,
+      "count": 2
+    },
+    {
+      "drug_name": "(佳泰莱200mg)注射用芦康沙妥珠单抗",
+      "specification": "200mg/瓶",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "(新盖慈安)葡萄糖酸钙注射液（中选）",
+      "specification": "10ml:1g/支",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "(自备)(15ml)帕妥珠曲妥珠单抗注射液(皮下注射)(负荷)",
+      "specification": "15ml:（1200mg+600mg）/瓶",
+      "is_external": true,
+      "count": 1
+    },
+    {
+      "drug_name": "(自备)(罗可适)奥瑞利珠单抗注射液(国谈)",
+      "specification": "300mg(10ml)/瓶",
+      "is_external": true,
+      "count": 1
+    },
+    {
+      "drug_name": "(自备)人血白蛋白（10g安普莱士）",
+      "specification": "50ml:10g/瓶",
+      "is_external": true,
+      "count": 1
+    },
+    {
+      "drug_name": "(自备)注射用盐酸曲拉西利(先声)",
+      "specification": "300mg/瓶",
+      "is_external": true,
+      "count": 1
+    },
+    {
+      "drug_name": "(自备)甲磺酸仑伐替尼胶囊(进口)",
+      "specification": "4mg*30粒/盒",
+      "is_external": true,
+      "count": 1
+    },
+    {
+      "drug_name": "(自备)硫培非格司亭注射液",
+      "specification": "0.6ml:6mg/支",
+      "is_external": true,
+      "count": 1
+    },
+    {
+      "drug_name": "(赞必佳)注射用芦比替定",
+      "specification": "4mg/瓶",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "(高罗华10mg)格菲妥单抗注射液(国谈)",
+      "specification": "10mg(10ml)/瓶",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "0.9%氯化钠注射液(科伦50ml-中选)",
+      "specification": "50ml/袋",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "10%葡萄糖注射液（双鹤-中选）",
+      "specification": "100ml/袋",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "依沃西单抗注射液（依达方）",
+      "specification": "100mg（10ml）/瓶",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "卡铂注射液(伯尔定)",
+      "specification": "15ml:150mg/支",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "复方氨基酸注射液（3AA）",
+      "specification": "250ml:10.65g/瓶",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "奥妥珠单抗注射液(1000mg)",
+      "specification": "40ml:1000mg/支",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "奥硝唑注射液（万隆-中选）",
+      "specification": "3ml:0.5g*5支/盒",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "注射用丝裂霉素(10mg)",
+      "specification": "10mg/瓶",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "注射用头孢唑林钠（1g中选）",
+      "specification": "1g*10瓶/盒",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "注射用盐酸伊达比星（艾诺宁）",
+      "specification": "5mg/瓶",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "注射用贝利尤单抗(倍力腾)",
+      "specification": "120mg/支",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "碳酸氢钠注射液（10ml）",
+      "specification": "10ml:0.5g*5支/盒",
+      "is_external": false,
+      "count": 1
+    },
+    {
+      "drug_name": "醋酸戈舍瑞林缓释植入剂(诺雷得3.6mg)(国谈)",
+      "specification": "3.6mg/支",
+      "is_external": false,
+      "count": 1
+    }
+  ],
+  "specifications": [
+    "100ml/袋",
+    "250ml/袋",
+    "1ml:20mg*10支/盒",
+    "1ml:5mg*10支/盒",
+    "4ml:100mg/支",
+    "10ml:100mg/支",
+    "80mg(2ml)/瓶",
+    "5ml*50支/盒",
+    "2ml:50mg*10支/盒",
+    "1ml:5mg*5支/盒",
+    "10ml:100mg/瓶",
+    "500ml/袋",
+    "200mg/瓶",
+    "100mg/瓶",
+    "0.2g/支",
+    "5ml:0.25mg*5支/盒",
+    "150mg/瓶",
+    "18ml:130mg/瓶",
+    "3.5mg/瓶",
+    "2ml:1.25万U*10支/盒",
+    "14ml:420mg/瓶",
+    "1ml:50mg*10支/盒",
+    "10ml:0.25g*5支/盒",
+    "20ml:100mg/瓶",
+    "10ml:50mg/支",
+    "10ml/支",
+    "1200mg/20ml/瓶",
+    "50mg/支",
+    "1ml:0.5mg/支",
+    "4ml:100mg/瓶",
+    "4ml:40mg/支",
+    "5ml:100mg/支",
+    "0.1g/支",
+    "0.5g/支",
+    "40mg*10瓶/盒",
+    "600mg:20ml/支",
+    "60mg/瓶",
+    "20mg*5支/盒",
+    "2ml:40mg/瓶",
+    "10ml:125mg/支",
+    "60mg/支",
+    "10ml:（600mg+600mg）/瓶",
+    "400mg/20ml/瓶",
+    "100mg（10ml）/瓶",
+    "1ml:0.5mg*10支/盒",
+    "100mg/支",
+    "120mg/支",
+    "500ml/瓶",
+    "500mg/10ml/支",
+    "600mg（20ml）/瓶",
+    "2ml:1mg/瓶",
+    "200mg/支",
+    "120mg(1.7ml)/瓶",
+    "600mg:12ml/瓶",
+    "50mg（2ml）/瓶",
+    "10ml:50mg*2支/盒",
+    "100mg（10ml）*1瓶/盒",
+    "2ml:40mg*6支/盒",
+    "2ml:0.5g*10支/盒",
+    "100mg*10瓶/盒",
+    "218mg：0.25mg/支",
+    "600mg:5ml/瓶",
+    "1ml:20mg/支",
+    "40ml:1000mg/支",
+    "50mg:10ml/瓶",
+    "5mg/瓶",
+    "1mg/支",
+    "50mL:500mg/瓶",
+    "10ml:43mg/支",
+    "300mg:30mL/瓶",
+    "30mg/瓶",
+    "2g:0.125g/支",
+    "100mg:10ml/瓶",
+    "5ml:232.5mg*4瓶/盒",
+    "10mg*5瓶/盒",
+    "5ml:30mg/瓶",
+    "10mg/支",
+    "400mg:20ml/瓶",
+    "0.1g/瓶",
+    "100mg:5ml/瓶",
+    "2ml:20mg*10支/盒",
+    "10ml:1.5g*50支/盒",
+    "15个USP博来霉素单位/支",
+    "5ml:30mg/支",
+    "100ml:20g（20%）/袋",
+    "500mg:50ml/瓶",
+    "10ml:1g*50支/盒",
+    "250ml/瓶",
+    "500mg（10ml）/瓶",
+    "50mg/瓶",
+    "2ml:0.1g*10支/盒",
+    "5mg/支",
+    "1.6mg/支",
+    "10000IU*2支/盒",
+    "5ml/支",
+    "200mg(2ml)/瓶",
+    "2mg/支",
+    "8ml:37.66mg/瓶",
+    "1440ml/袋",
+    "1mg/瓶",
+    "3ml:15mg/支",
+    "0.6ml:6mg/支",
+    "10ml:20mg/瓶",
+    "40mg*6瓶/盒",
+    "5ml:4mg/支",
+    "180mg/瓶",
+    "1ml:3mg/支",
+    "4ml:0.4g/支",
+    "80mg/支",
+    "10mg*10支/盒",
+    "10mg(10ml)/瓶",
+    "1ml:200mg/支",
+    "5ml:17.5mg*10支/盒",
+    "150ug/支",
+    "15ml:（1200mg+600mg）/瓶",
+    "0.5g*5支/盒",
+    "100mg:4ml/瓶",
+    "100ml:5mg/支",
+    "20mg/支",
+    "20mg:1.0ml/支",
+    "250ml（20%）/瓶",
+    "3ml:300单位(预填充)/支",
+    "500ml:50g/瓶",
+    "5ml:0.1g*5支/盒",
+    "80mg:4ml/支",
+    "10mg/瓶",
+    "10ml:0.5g*5支/盒",
+    "10ml:1g/支",
+    "15ml:150mg/支",
+    "1g*10瓶/盒",
+    "250ml:10.65g/瓶",
+    "3.6mg/支",
+    "300mg(10ml)/瓶",
+    "300mg/瓶",
+    "3ml:0.5g*5支/盒",
+    "4mg*30粒/盒",
+    "4mg/瓶",
+    "50ml/袋",
+    "50ml:10g/瓶"
+  ]
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+data/*.xls
+data/*.xlsx
+backend/data/*.xls
+backend/data/*.xlsx
+*.xls
+*.xlsx
+ml/eval_outputs/
+backend/ml/eval_outputs/
+ml/requirements-train.txt
+requirements-train.txt
